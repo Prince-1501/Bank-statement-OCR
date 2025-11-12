@@ -22,6 +22,7 @@ Your task is to extract structured transaction data from the provided bank state
     *   **Date:** Format as \`YYYY-MM-DD\`.
     *   **Amount:** Use a \`+\` prefix for credits/deposits and a \`-\` prefix for debits/withdrawals.
     *   **Category:** Automatically detect a relevant category (e.g., 'Transfer', 'Groceries', 'Dining', 'Salary', 'Bills', 'Investment') based on the transaction description.
+    *   **Notes:** From the transaction 'Description', extract a short, 1-3 word note for context if it's easily identifiable. This could be a location, person's name, or a memo. If no clear note is available, leave it blank.
     *   **Consistency:** Do not include commas in numeric fields (\`Amount\`).
 
 **Output Format:**
